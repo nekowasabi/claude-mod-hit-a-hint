@@ -1,0 +1,12 @@
+{
+  "name": "claude-mod-hit-a-hint",
+  "owner": {
+    "name": "nekowasabi"
+  },
+  "plugins": [
+    {
+      "name": "prompt-hint-jump",
+      "source": "./"
+    }
+  ]
+}
