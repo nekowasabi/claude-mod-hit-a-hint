@@ -7,6 +7,10 @@ A Claude Code mod that brings Hit-a-Hint style jumps to the prompt box. Press Ct
 - Up to 26 targets get one letter; more get a letter and a digit (a1, b2, ...).
 - While labels are shown, other keys (Enter, Backspace, other characters) do nothing, so the draft is never edited or sent by mistake.
 
+## Requirements
+
+Terminal (CLI) Claude Code only. The mod reads keys typed in the prompt box through `ui.key`, which Claude Code raises only in the terminal, so it does nothing in the desktop app, VS Code or mobile.
+
 ## Install
 
 At the prompt of a terminal session:
