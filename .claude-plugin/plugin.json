@@ -1,0 +1,5 @@
+{
+  "name": "prompt-hint-jump",
+  "version": "0.1.0",
+  "description": "Ctrl+] shows hint labels on words in the prompt box; typing a label moves the caret there, Esc cancels."
+}
